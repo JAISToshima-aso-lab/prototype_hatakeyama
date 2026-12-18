@@ -1,0 +1,21 @@
+/* このファイルでサイト全体の配色・書体・余白・配置を変更できます。 */
+:root {
+  --ink: #0a233e;
+  --muted: #4a6178;
+  --link: #075989;
+  --accent: #fa7826;
+  --paper: #fff;
+  --tint: #f2f6f9;
+  --line: #d7e0e8;
+  --hero: #071a2e;
+  --font: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+  --title-font: var(--font);
+  --width: 1180px;
+  --gutter: clamp(22px, 7vw, 120px);
+  --section-space: clamp(52px, 5.5vw, 88px);
+  --title-width: 24%;
+  --column-gap: 6%;
+  --photo-width: 270px;
+  --hero-height: clamp(460px, 38vw, 640px);
+  --hero-focus: 65% 48%;
+}

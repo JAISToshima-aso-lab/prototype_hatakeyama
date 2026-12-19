@@ -1,0 +1,108 @@
+{
+  "members": [
+    {
+      "id": "oshima",
+      "name": "大島 義文",
+      "en": "Yoshifumi Oshima",
+      "role": "教授",
+      "roleEn": "Professor",
+      "topic": "電子顕微鏡を使ったナノ材料の力学計測と電気伝導測定",
+      "topicEn": "In situ electron microscopy of mechanical and electrical properties at the nanoscale",
+      "status": "current"
+    },
+    {
+      "id": "aso",
+      "name": "麻生 浩平",
+      "en": "Kohei Aso",
+      "role": "講師",
+      "roleEn": "Senior Lecturer",
+      "topic": "電子顕微鏡とデータ科学による電池材料の構造解析",
+      "topicEn": "Electron microscopy and data science for battery materials",
+      "status": "current"
+    }
+  ],
+  "papers": [
+    {
+      "ids": [
+        "aso",
+        "oshima"
+      ],
+      "year": "2026",
+      "title": "Atomic-Resolution Electron Microscopy of Cathode–Electrolyte Interfacial Degradation: Zr-Based Oxide-Coated Regions Preserve Layered LiCoO₂",
+      "authors": "Kohei Aso, Hiroki Ito, Sho Asano, Takafumi Kakeya, Kazuki Yamanaka, Koshi Taniguchi, Yanzhao Li, Kenta Watanabe, Masaaki Hirayama, Yoshifumi Oshima",
+      "journal": "Batteries & Supercaps 9, e70318",
+      "doi": "10.1002/batt.70318",
+      "url": "https://doi.org/10.1002/batt.70318",
+      "summary": "電池の正極と電解質の界面を原子分解能で観察し、ジルコニウム系酸化物で覆われた領域でコバルト酸リチウムの層状構造が保たれることを示しました。",
+      "summaryEn": "Atomic-resolution images showed that a zirconium-based oxide coating helped preserve the layered structure of lithium cobalt oxide at the cathode–electrolyte interface."
+    },
+    {
+      "ids": [
+        "oshima"
+      ],
+      "year": "2026",
+      "title": "Microdroplet coalescence driving mass formation of twisted bilayer fragments via spontaneous liquid-liquid phase separation",
+      "authors": "Shotaro Yotsuya, Takahiko Endo, Yasumitsu Miyata, Chen Li, Guanting Liu, Limi Chen, Yoshifumi Oshima, Hiroaki Onoe, Christian Ruyer-Quil, Akihiro Tsurusaki, Susumu Okada, Mina Maruyama, Luwei Zheng, Yaheng Wang, Kazunori Serita, Daisuke Kiriya",
+      "journal": "Matter 9, 102658",
+      "doi": "10.1016/j.matt.2026.102658",
+      "url": "https://doi.org/10.1016/j.matt.2026.102658",
+      "summary": "微小な液滴が合体する力で単層の半導体を折り畳み、上下の結晶の向きがずれた二層構造を一度に多数作製しました。",
+      "summaryEn": "Coalescing droplets folded a semiconductor sheet into many small bilayers with a twist between the two crystal lattices."
+    },
+    {
+      "ids": [
+        "oshima"
+      ],
+      "year": "2026",
+      "title": "Plastic deformation in nanodiamonds",
+      "authors": "Jiaqi Zhang, Chunmeng Liu, Xing Li, Lilin Xie, Yongzhao Zhang, Yoshifumi Oshima, Shaobo Cheng, Yang Lu, Chongxin Shan",
+      "journal": "Nature Communications 17, 4290",
+      "doi": "10.1038/s41467-026-70189-6",
+      "url": "https://doi.org/10.1038/s41467-026-70189-6",
+      "summary": "ナノダイヤモンドを電子顕微鏡の中で圧縮し、非晶質の炭素が網目状に広がることで大きな変形が可能になる様子を捉えました。",
+      "summaryEn": "Compression inside an electron microscope revealed how a network of amorphous carbon allows nanodiamonds to undergo large plastic deformations."
+    },
+    {
+      "ids": [
+        "aso",
+        "oshima"
+      ],
+      "year": "2025",
+      "title": "Low-Dose Nanoscale Visualization of Crystal Phases in Epitaxial Cathodes via Cepstral Matching of Scanning Nanobeam Electron Diffraction",
+      "authors": "Kohei Aso, Takafumi Kakeya, Takumu Tsuchida, Hiroki Ito, Sho Asano, Kenta Watanabe, Kazutaka Mitsuishi, Koji Kimoto, Keisuke Shinoda, Takuya Masuda, Masaaki Hirayama, Yoshifumi Oshima",
+      "journal": "Nano Letters 25, 15840",
+      "doi": "10.1021/acs.nanolett.5c03692",
+      "url": "https://doi.org/10.1021/acs.nanolett.5c03692",
+      "summary": "少ない電子線量で取得した回折図形を解析し、リチウムイオン電池の正極で結晶構造が変化した場所をナノメートル単位で特定しました。",
+      "summaryEn": "By comparing low-dose electron diffraction patterns, we mapped where crystal phases changed in a lithium-ion battery cathode."
+    },
+    {
+      "ids": [
+        "aso",
+        "oshima"
+      ],
+      "year": "2025",
+      "title": "Deformation mechanism behind the unique texture of Kanazawa gold leaf",
+      "authors": "Yuanzhe Xu, Satoshi Ichikawa, Kohei Aso, Hideyuki Murata, Yoshifumi Oshima",
+      "journal": "npj Heritage Science 13, 477",
+      "doi": "10.1038/s40494-025-02055-5",
+      "url": "https://doi.org/10.1038/s40494-025-02055-5",
+      "summary": "箔打ちの工程ごとに結晶の向きを調べ、金沢金箔を薄く延ばす過程で結晶がどの面に沿ってすべるかを明らかにしました。",
+      "summaryEn": "We tracked crystal orientations through successive stages of gold beating to identify how slip within the crystals shapes Kanazawa gold leaf."
+    },
+    {
+      "ids": [
+        "oshima"
+      ],
+      "year": "2010",
+      "title": "One-by-One Introduction of Single Lattice Planes in a Bottlenecked Gold Contact during Stretching",
+      "authors": "Yoshifumi Oshima, Yoshihiko Kurui, Kunio Takayanagi",
+      "journal": "Journal of the Physical Society of Japan 79, 054702",
+      "doi": "10.1143/JPSJ.79.054702",
+      "url": "https://doi.org/10.1143/JPSJ.79.054702",
+      "summary": "くびれた金の接点を引き伸ばし、格子面が一枚ずつ増える過程を電気伝導の変化とともに観察しました。",
+      "summaryEn": "As a narrow gold contact stretched, we recorded its electrical conductance and watched lattice planes appear one at a time."
+    }
+  ],
+  "photos": []
+}

@@ -1,0 +1,145 @@
+{
+  "topics": [
+    {
+      "slug": "mechanics",
+      "title": "ナノ物質の機械的特性",
+      "titleEn": "Nanomechanics",
+      "text": "金属を原子数個の太さまで細くすると、伸びやすさはどう変わるのでしょうか。電子顕微鏡の中で試料を引き伸ばす装置を開発し、加えた力と原子の並びを同時に記録します。",
+      "textEn": "How easily does a metal stretch when it is only a few atoms wide? We build instruments that stretch a sample inside an electron microscope and record the applied force alongside images of its atomic structure.",
+      "url": "https://www.jaist-oshima-labo.com/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E3%83%9B%E3%83%BC%E3%83%A0/%E7%A0%94%E7%A9%B6%E5%86%85%E5%AE%B9/%E3%83%8A%E3%83%8E%E7%89%A9%E8%B3%AA%E3%81%AE%E6%A9%9F%E6%A2%B0%E7%9A%84%E7%89%B9%E6%80%A7/"
+    },
+    {
+      "slug": "transport",
+      "title": "ナノ物質の電気伝導特性",
+      "titleEn": "Electrical transport at the nanoscale",
+      "text": "炭素原子が一層に並ぶグラフェンを細いリボンにすると、端の原子の並び方が電流の流れに影響します。電極の間にリボンを架け、原子配列を観察しながら電気伝導を測定します。",
+      "textEn": "In a narrow ribbon of graphene, the arrangement of atoms along each edge affects the flow of current. We suspend ribbons between electrodes to measure conductance while imaging their atomic structure.",
+      "url": "https://www.jaist-oshima-labo.com/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E3%83%9B%E3%83%BC%E3%83%A0/%E7%A0%94%E7%A9%B6%E5%86%85%E5%AE%B9/%E3%83%8A%E3%83%8E%E7%89%A9%E8%B3%AA%E3%81%AE%E9%9B%BB%E6%B0%97%E4%BC%9D%E5%B0%8E%E7%89%B9%E6%80%A7/"
+    },
+    {
+      "slug": "electrochemistry",
+      "title": "電気化学反応の可視化",
+      "titleEn": "Imaging electrochemical reactions",
+      "text": "充電と放電を繰り返すうちに、電池の正極はどこから変化するのでしょうか。細く絞った電子線で試料を走査し、回折図形から、結晶構造の異なる領域がどこに広がるかを調べます。",
+      "textEn": "Where do changes first appear in a battery cathode as it charges and discharges? We scan a narrow electron beam across the sample and use diffraction patterns to locate regions with different crystal structures.",
+      "url": "https://www.jaist-oshima-labo.com/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E3%83%9B%E3%83%BC%E3%83%A0/%E7%A0%94%E7%A9%B6%E5%86%85%E5%AE%B9/%E9%9B%BB%E6%B0%97%E5%8C%96%E5%AD%A6%E5%8F%8D%E5%BF%9C%E3%81%AE%E5%8F%AF%E8%A6%96%E5%8C%96/"
+    },
+    {
+      "slug": "metrology",
+      "title": "ピコメートル計測への挑戦",
+      "titleEn": "Picometre-scale measurements",
+      "text": "ナノ粒子の内部では、場所によって原子の間隔がわずかに変わります。電子顕微鏡像に含まれるノイズの影響を統計的に抑え、粒子の形とひずみの分布との関係を調べます。",
+      "textEn": "The distance between atoms varies slightly across a nanoparticle. We use statistical methods to reduce the influence of image noise and investigate how particle shape affects the distribution of strain.",
+      "url": "https://www.jaist-oshima-labo.com/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E3%83%9B%E3%83%BC%E3%83%A0/%E7%A0%94%E7%A9%B6%E5%86%85%E5%AE%B9/%E3%83%94%E3%82%B3%E3%83%A1%E3%83%BC%E3%83%88%E3%83%AB%E8%A8%88%E6%B8%AC%E3%81%B8%E3%81%AE%E6%8C%91%E6%88%A6/"
+    },
+    {
+      "slug": "deformation",
+      "title": "二次元物質の力学的構造変形",
+      "titleEn": "Deformation of two-dimensional materials",
+      "text": "原子数層ほどの薄い材料は、引っ張ったり折り畳んだりすると、どのように形を変えるのでしょうか。変形に伴って原子の並びや層の重なり方が変わる様子を電子顕微鏡で観察します。",
+      "textEn": "What happens when we stretch or fold a sheet just a few atoms thick? Electron microscopy lets us examine how the atoms rearrange and how adjacent layers line up as the sheet changes shape.",
+      "url": "https://www.jaist-oshima-labo.com/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E3%83%9B%E3%83%BC%E3%83%A0/%E7%A0%94%E7%A9%B6%E5%86%85%E5%AE%B9/2-%E6%AC%A1%E5%85%83%E7%89%A9%E8%B3%87%E7%89%B9%E6%9C%89%E3%81%AE%E5%8A%9B%E5%AD%A6%E7%9A%84%E6%A7%8B%E9%80%A0%E5%A4%89%E5%BD%A2/"
+    }
+  ],
+  "talks": [
+    {
+      "date": "2026-09-02",
+      "year": "2026",
+      "speaker": "大島 義文",
+      "speakerEn": "Yoshifumi Oshima",
+      "title": "二硫化モリブデンのナノリボン素子における間接電子線ゲートのその場TEM観察",
+      "titleEn": "In Situ TEM Study of Indirect Electron-Beam Gating in a MoS₂ Nanoribbon Device",
+      "event": "第21回国際顕微鏡学会議（IMC21）・リバプール",
+      "eventEn": "21st International Microscopy Congress (IMC21), Liverpool, UK",
+      "url": "https://www.jaist-oshima-labo.com/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E3%83%9B%E3%83%BC%E3%83%A0/%E5%AD%A6%E4%BC%9A%E7%99%BA%E8%A1%A8/"
+    },
+    {
+      "date": "2026-09-01",
+      "year": "2026",
+      "speaker": "麻生 浩平",
+      "speakerEn": "Kohei Aso",
+      "title": "4D-STEMによるコバルト酸リチウム正極界面の構造変化の低線量マッピング",
+      "titleEn": "Low-dose mapping of structural changes at LiCoO₂ cathode interfaces by 4D-STEM cepstral analysis",
+      "event": "第21回国際顕微鏡学会議（IMC21）・リバプール",
+      "eventEn": "21st International Microscopy Congress (IMC21), Liverpool, UK",
+      "url": "https://www.jaist-oshima-labo.com/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E3%83%9B%E3%83%BC%E3%83%A0/%E5%AD%A6%E4%BC%9A%E7%99%BA%E8%A1%A8/"
+    },
+    {
+      "date": "2026-07-17",
+      "year": "2026",
+      "speaker": "麻生 浩平",
+      "speakerEn": "Kohei Aso",
+      "title": "4D-STEMケプストラム照合解析による電池正極のナノ構造マッピング",
+      "titleEn": "Mapping the nanostructure of battery cathodes by 4D-STEM cepstral matching",
+      "event": "日本顕微鏡学会 夏の電子顕微鏡解析技術フォーラム・能登",
+      "eventEn": "Japanese Society of Microscopy Summer Forum on Electron Microscopy Analysis, Noto, Japan",
+      "url": "https://www.jaist-oshima-labo.com/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E3%83%9B%E3%83%BC%E3%83%A0/%E7%A0%94%E7%A9%B6%E6%A5%AD%E7%B8%BE/"
+    },
+    {
+      "date": "2026-06-01",
+      "year": "2026",
+      "speaker": "麻生 浩平",
+      "speakerEn": "Kohei Aso",
+      "title": "格子対の相関からオキシ水酸化チタンナノ粒子の三次元構造を解析",
+      "titleEn": "Data-driven lattice-pair correlation analysis for three-dimensional structural determination of titanium oxyhydroxide nanoparticles",
+      "event": "国際マイクロビーム分析連合 第9回会議（IUMAS 9）・西安",
+      "eventEn": "9th Meeting of the International Union of Microbeam Analysis Societies (IUMAS 9), Xi’an, China",
+      "url": "https://www.jaist-oshima-labo.com/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E3%83%9B%E3%83%BC%E3%83%A0/%E5%AD%A6%E4%BC%9A%E7%99%BA%E8%A1%A8/"
+    },
+    {
+      "date": "2026-05-06",
+      "year": "2026",
+      "speaker": "大島 義文",
+      "speakerEn": "Yoshifumi Oshima",
+      "title": "金のナノ接点で表面が引き起こす軟化を測る",
+      "titleEn": "Measuring surface-induced softening in gold [111] nanocontacts",
+      "event": "MATERIALS 2026・オンライン招待講演",
+      "eventEn": "MATERIALS 2026, invited talk, online",
+      "url": "https://www.jaist-oshima-labo.com/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E3%83%9B%E3%83%BC%E3%83%A0/%E7%A0%94%E7%A9%B6%E6%A5%AD%E7%B8%BE/"
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-10-24",
+      "title": "JAISTフェスティバルでの研究室の様子を公開しました",
+      "titleEn": "Photos from JAIST Festival 2026",
+      "url": "https://www.jaist-oshima-labo.com/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E3%83%9B%E3%83%BC%E3%83%A0/%E7%A0%94%E7%A9%B6%E5%AE%A4%E3%81%AE%E9%A2%A8%E6%99%AF/%E4%BA%A4%E6%B5%81/"
+    },
+    {
+      "date": "2026-10-01",
+      "title": "東京科学大学の学生を迎え、次世代電池材料について議論しました",
+      "titleEn": "A visiting student from Institute of Science Tokyo presented research on next-generation battery materials",
+      "url": "https://www.jaist-oshima-labo.com/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E3%83%9B%E3%83%BC%E3%83%A0/%E7%A0%94%E7%A9%B6%E5%AE%A4%E3%81%AE%E9%A2%A8%E6%99%AF/%E4%BA%A4%E6%B5%81/"
+    },
+    {
+      "date": "2026-09-01",
+      "title": "リバプールで開催された国際顕微鏡学会議 IMC21 で発表しました",
+      "titleEn": "Our group presented at the International Microscopy Congress in Liverpool",
+      "url": "https://www.jaist-oshima-labo.com/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E3%83%9B%E3%83%BC%E3%83%A0/%E5%AD%A6%E4%BC%9A%E7%99%BA%E8%A1%A8/"
+    },
+    {
+      "date": "2026-06-04",
+      "title": "麻生浩平講師が IUMAS 9 で Early Career Scientist Award を受賞しました",
+      "titleEn": "Kohei Aso received the Early Career Scientist Award at IUMAS 9",
+      "url": "https://fp.jaist.ac.jp/public/Default2.aspx?id=724&l=1"
+    },
+    {
+      "date": "2026-03-05",
+      "title": "液滴の合体を利用して二次元半導体を折り畳む手法を開発しました",
+      "titleEn": "A new method uses coalescing droplets to fold two-dimensional semiconductors",
+      "url": "https://www.jaist.ac.jp/whatsnew/press/2026/03/05-1.html"
+    },
+    {
+      "date": "2025-10-28",
+      "title": "リチウムイオン電池の正極で起きる結晶構造の変化を可視化しました",
+      "titleEn": "Mapping structural changes in lithium-ion battery cathodes",
+      "url": "https://www.jaist.ac.jp/whatsnew/press/2025/10/28-2.html"
+    },
+    {
+      "date": "2025-10-07",
+      "title": "金沢金箔の薄さと輝きを支える結晶の変形を解明しました",
+      "titleEn": "How crystal deformation gives Kanazawa gold leaf its texture",
+      "url": "https://www.jaist.ac.jp/whatsnew/press/2025/10/07-1.html"
+    }
+  ]
+}

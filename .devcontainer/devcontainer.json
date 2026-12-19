@@ -1,0 +1,16 @@
+{
+  "name": "大島・麻生研究室 更新管理",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:24-bookworm",
+  "forwardPorts": [
+    4320
+  ],
+  "portsAttributes": {
+    "4320": {
+      "label": "更新管理（非公開）",
+      "onAutoForward": "openBrowser",
+      "protocol": "http"
+    }
+  },
+  "postCreateCommand": "npm --prefix manage ci --omit=optional --ignore-scripts",
+  "postStartCommand": "bash -c 'nohup node manage/server.js > /tmp/oshima-lab-editor.log 2>&1 < /dev/null &'"
+}

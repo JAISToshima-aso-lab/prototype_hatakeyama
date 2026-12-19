@@ -1,0 +1,12 @@
+{
+  "name": "oshima-aso-lab-preview",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "pdfjs-dist": "6.5.438",
+    "papaparse": "5.5.3"
+  }
+}
